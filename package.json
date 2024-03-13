@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev":"ts-node-dev --respawn --transpile-only src/raw-query.ts",
-    "table":"npx prisma studio"
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/raw-query.ts",
+    "table": "npx prisma studio"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +19,7 @@
     "typescript": "^5.4.2"
   },
   "dependencies": {
-    "@prisma/client": "^5.10.2"
+    "@prisma/client": "^5.10.2",
+    "node-fetch": "^3.3.2"
   }
 }
